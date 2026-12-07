@@ -11,6 +11,8 @@ const quantity = document.querySelector('#quantite')
 const prix = document.querySelector('#prix')
 const image = document.querySelector('#image')
 const modal = document.querySelector('#modal')
+const btnsave = document.querySelector('#save-plant')
+const textmodifie = document.querySelector('#text-form')
 
 export function validation(plantes) {
     form.addEventListener('submit', (e) => {
